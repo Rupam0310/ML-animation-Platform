@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+code {
+  font-family: 'JetBrains Mono', source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom component styles */
+.ml-card {
+  @apply bg-white rounded-lg shadow-md border border-gray-200 p-6 hover:shadow-lg transition-shadow duration-200;
+}
+
+.ml-button {
+  @apply px-4 py-2 rounded-md font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+}
+
+.ml-button-primary {
+  @apply ml-button bg-primary-600 text-white hover:bg-primary-700 focus:ring-primary-500;
+}
+
+.ml-button-secondary {
+  @apply ml-button bg-secondary-600 text-white hover:bg-secondary-700 focus:ring-secondary-500;
+}
+
+.ml-input {
+  @apply block w-full rounded-md border-gray-300 shadow-sm focus:border-primary-500 focus:ring-primary-500;
+}
+
+/* Visualization containers */
+.viz-container {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-4;
+}
+
+.viz-container svg {
+  @apply w-full h-full;
+}
+
+/* Gamification elements */
+.xp-bar {
+  @apply bg-gray-200 rounded-full h-2 overflow-hidden;
+}
+
+.xp-progress {
+  @apply bg-gradient-to-r from-primary-500 to-secondary-500 h-full transition-all duration-500 ease-out;
+}
+
+.badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.badge-gold {
+  @apply badge bg-yellow-100 text-yellow-800;
+}
+
+.badge-silver {
+  @apply badge bg-gray-100 text-gray-800;
+}
+
+.badge-bronze {
+  @apply badge bg-orange-100 text-orange-800;
+}
+
+/* Animation utilities */
+.animate-pulse-slow {
+  animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Module-specific styles */
+.linear-algebra-playground {
+  @apply relative overflow-hidden;
+}
+
+.vector-arrow {
+  @apply cursor-pointer transition-all duration-200;
+}
+
+.vector-arrow:hover {
+  @apply stroke-2;
+}
+
+.probability-slider {
+  @apply w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer;
+}
+
+.probability-slider::-webkit-slider-thumb {
+  @apply appearance-none w-4 h-4 bg-primary-600 rounded-full cursor-pointer;
+}
+
+/* D3.js visualization styles */
+.d3-tooltip {
+  @apply absolute bg-gray-900 text-white px-2 py-1 rounded text-sm pointer-events-none z-50;
+}
+
+.axis-label {
+  @apply text-sm font-medium fill-gray-700;
+}
+
+.grid-line {
+  @apply stroke-gray-300 stroke-1;
+}
+
+/* Loading states */
+.loading-spinner {
+  @apply inline-block animate-spin rounded-full h-4 w-4 border-b-2 border-primary-600;
+}

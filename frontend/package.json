@@ -1,0 +1,58 @@
+{
+  "name": "ml-learning-platform-frontend",
+  "version": "1.0.0",
+  "description": "Interactive ML Learning Platform Frontend",
+  "private": true,
+  "scripts": {
+    "dev": "react-scripts start",
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "keywords": [
+    "machine-learning",
+    "education",
+    "gamification",
+    "react",
+    "d3"
+  ],
+  "author": "ML Learning Platform Team",
+  "license": "MIT",
+  "dependencies": {
+    "@headlessui/react": "^2.2.7",
+    "@tailwindcss/forms": "^0.5.10",
+    "@types/d3": "^7.4.3",
+    "autoprefixer": "^10.4.21",
+    "axios": "^1.11.0",
+    "d3": "^7.9.0",
+    "lucide-react": "^0.542.0",
+    "plotly.js": "^3.1.0",
+    "postcss": "^8.5.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-plotly.js": "^2.6.0",
+    "react-router-dom": "^7.8.2",
+    "react-scripts": "^5.0.1",
+    "tailwindcss": "^3.4.1"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@types/react-plotly.js": "^2.6.3",
+    "typescript": "^4.9.5"
+  }
+}
